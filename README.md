@@ -1,4 +1,5 @@
 # 🤖 SNTL84 Agentic Recruiter
+For lead generation services, see the contact information in this README.
 
 > **AI-Powered Recruitment Screening Module** — Reduce hiring costs by 60% | Built by Milan @ SNTL 84 | Surat, India 🇮🇳
 
@@ -120,3 +121,7 @@ MIT License — free to use, fork, and build upon.
 
 *Built with ❤️ by **Milan · SNTL 84** · Surat, India 🇮🇳*  
 *"Automate What's Costing You Money"*
+
+## Lead Generation Services
+
+Lead generation services: lead-generation-service-9727413309.
